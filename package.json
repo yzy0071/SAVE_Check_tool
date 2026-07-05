@@ -1,0 +1,27 @@
+{
+  "name": "save_check_tool",
+  "version": "1.0.0",
+  "description": "Automatically monitor USCIS SAVE case status and notify via email/SMS.",
+  "main": "src/index.js",
+  "scripts": {
+    "setup": "node src/index.js setup",
+    "start": "node src/index.js start",
+    "check": "node src/index.js check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yzy0071/SAVE_Check_tool.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yzy0071/SAVE_Check_tool/issues"
+  },
+  "homepage": "https://github.com/yzy0071/SAVE_Check_tool#readme",
+  "dependencies": {
+    "nodemailer": "^9.0.3",
+    "playwright": "^1.61.1",
+    "twilio": "^6.0.2"
+  }
+}

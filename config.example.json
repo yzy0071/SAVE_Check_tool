@@ -1,0 +1,34 @@
+{
+  "case": {
+    "identificationType": "caseNumber",
+    "verificationCaseNumber": "YOUR_CASE_NUMBER",
+    "dateOfBirth": {
+      "month": "04",
+      "day": "28",
+      "year": "1986"
+    }
+  },
+  "checkIntervalMinutes": 60,
+  "notifyOnStatus": ["return to agency"],
+  "email": {
+    "enabled": true,
+    "smtp": {
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "user": "your@gmail.com",
+      "pass": "your-app-password"
+    },
+    "from": "your@gmail.com",
+    "to": "your@gmail.com"
+  },
+  "sms": {
+    "enabled": false,
+    "twilio": {
+      "accountSid": "ACxxxxxxxx",
+      "authToken": "your-auth-token",
+      "from": "+1234567890",
+      "to": "+1234567890"
+    }
+  }
+}

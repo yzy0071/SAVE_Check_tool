@@ -1,9 +1,6 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
+node_modules/
+config.json
+.state.json
 .env
 
 # OS
